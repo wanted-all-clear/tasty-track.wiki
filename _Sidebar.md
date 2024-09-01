@@ -1,6 +1,7 @@
 # [🏡 Home](https://github.com/wanted-all-clear/tasty-track/wiki)
 ### 🧑🏻‍💻 기술 선택 이유
   * [Docker](https://github.com/wanted-all-clear/tasty-track/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
+  * [SpringSecurity 도입](https://github.com/wanted-all-clear/tasty-track/wiki/SpringSecurity-%EB%8F%84%EC%9E%85)
 <br>
 
 ### 💥 트러블 슈팅
