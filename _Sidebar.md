@@ -1,3 +1,7 @@
 ## [🏡 Home](https://github.com/wanted-all-clear/tasty-track/wiki)
-  * [기술 선택 이유](https://github.com/wanted-all-clear/tasty-track/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
-  * [트러블 슈팅](https://github.com/wanted-all-clear/tasty-track/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+#### 기술 선택 이유
+  * [Docker](https://github.com/wanted-all-clear/tasty-track/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
+#### 트러블 슈팅
+  * [Invalid-use-of-argument-matchers!](https://github.com/wanted-all-clear/tasty-track/wiki/Invalid-use-of-argument-matchers!)
+#### 고민한 흔적
+  * [위도, 경도의 데이터 타입](https://github.com/wanted-all-clear/tasty-track/wiki/%EC%9C%84%EB%8F%84,-%EA%B2%BD%EB%8F%84%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85)
