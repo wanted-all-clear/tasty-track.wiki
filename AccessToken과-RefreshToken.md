@@ -5,9 +5,7 @@ API 요청 시, 사용자의 인증이 필요했습니다. 즉, 사용자가 우
 
 ## 🛠️ 선택 기술
 AccessToken: JWT (JSON Web Token)
-
 <br>
-
 RefreshToken: Spring의 SecureRandom을 활용해 랜덤한 난수로 생성
 
 <br>
