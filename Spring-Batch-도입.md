@@ -43,6 +43,7 @@
 
 ### 2. 스프링 배치 도입 후
 - **9분 34초** 소요<br>
+- `JobCompletionNotificationListener`를 사용하여 배치 작업의 시작 시간과 종료 시간, 소요 시간을 측정하였습니다.
 <div>
     <img src="https://github.com/user-attachments/assets/5017a01c-3b13-4e95-a91c-f05def8557ff">
     <img src="https://github.com/user-attachments/assets/9ab75624-6559-4ff8-b046-984d86ac5bfb">
