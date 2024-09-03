@@ -29,3 +29,22 @@
     - Spring Batch는 배치 작업의 모니터링과 관리를 위한 도구들을 제공합니다. 이를 통해 처리된 데이터의 상태와 진행 상황을 추적할 수 있으며, 배치 작업의 성공 여부를 쉽게 확인하고, 문제 발생 시 신속하게 원인을 파악할 수 있습니다.
 
 <br>
+
+## 🔧 Spring Batch를 통한 성능 개선
+> 서울시 음식점 데이터 10,000개 기준
+### 1. 스프링 배치 도입 전
+- **11분 44초** 소요<br>
+![배치 전_1 11분 44초](https://github.com/user-attachments/assets/4780a132-32ce-4beb-9e8a-64d2127495fe)
+![배치 전_2 11분 44초](https://github.com/user-attachments/assets/c5099fc5-b3d4-46ec-969f-6cb278e906b2)
+
+<br>
+
+### 2. 스프링 배치 도입 후
+- **9분 34초** 소요<br>
+![배치1 시작시간](https://github.com/user-attachments/assets/9215e9a2-15e7-4e5c-9cae-6399a219c8f8)
+![배치2 종료시간](https://github.com/user-attachments/assets/9ab75624-6559-4ff8-b046-984d86ac5bfb)
+
+> 약 18.47%의 성능이 개선되었습니다.
+
+
+<br>
