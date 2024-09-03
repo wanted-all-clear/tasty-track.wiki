@@ -49,6 +49,6 @@
     <img src="https://github.com/user-attachments/assets/9ab75624-6559-4ff8-b046-984d86ac5bfb">
 </div>
 
-### 💡 약 18.47%의 성능이 개선되었습니다.
+### 💡 11분 44초 → 9분 34초 : 약 18.47%의 성능이 개선되었습니다.
 
 <br>
