@@ -3,6 +3,7 @@
   * [SpringSecurity 도입](https://github.com/wanted-all-clear/tasty-track/wiki/SpringSecurity-%EB%8F%84%EC%9E%85)
   * [AccessToken과 RefreshToken](https://github.com/wanted-all-clear/tasty-track/wiki/AccessToken%EA%B3%BC-RefreshToken)
   * [ComplatableFuture](https://github.com/wanted-all-clear/tasty-track/wiki/ComplatableFuture)
+  * [Spring Batch 도입](https://github.com/wanted-all-clear/tasty-track/wiki/Spring-Batch-%EB%8F%84%EC%9E%85)
 <br>
 
 ### 💥 트러블 슈팅
