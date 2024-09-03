@@ -34,17 +34,21 @@
 > 서울시 음식점 데이터 10,000개 기준
 ### 1. 스프링 배치 도입 전
 - **11분 44초** 소요<br>
-![배치 전_1 11분 44초](https://github.com/user-attachments/assets/4780a132-32ce-4beb-9e8a-64d2127495fe)
-![배치 전_2 11분 44초](https://github.com/user-attachments/assets/c5099fc5-b3d4-46ec-969f-6cb278e906b2)
+<div>
+    <img src="https://github.com/user-attachments/assets/4780a132-32ce-4beb-9e8a-64d2127495fe">
+    <img src="https://github.com/user-attachments/assets/c5099fc5-b3d4-46ec-969f-6cb278e906b2">
+</div>
 
 <br>
 
 ### 2. 스프링 배치 도입 후
 - **9분 34초** 소요<br>
-![배치1 시작시간](https://github.com/user-attachments/assets/9215e9a2-15e7-4e5c-9cae-6399a219c8f8)
-![배치2 종료시간](https://github.com/user-attachments/assets/9ab75624-6559-4ff8-b046-984d86ac5bfb)
+<div>
+    <img src="https://github.com/user-attachments/assets/5017a01c-3b13-4e95-a91c-f05def8557ff">
+    <img src="https://github.com/user-attachments/assets/9ab75624-6559-4ff8-b046-984d86ac5bfb">
+</div>
 
-> 약 18.47%의 성능이 개선되었습니다.
+### 💡 약 18.47%의 성능이 개선되었습니다.
 
 
 <br>
