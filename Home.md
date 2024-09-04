@@ -1,6 +1,6 @@
 # 😋 Tasty Track
 ## 👥 팀원
-|           <a href="https://github.com/fkznsha23">김은정</a>           |           <a href="https://github.com/bsjin1122">배서진</a>           |           <a href="https://github.com/ohyeryung">오예령</a>           |           <a href="https://github.com/ryuneng">유리빛나</a>           |
+|           <a href="https://github.com/rladmswjd119">김은정</a>           |           <a href="https://github.com/bsjin1122">배서진</a>           |           <a href="https://github.com/ohyeryung">오예령</a>           |           <a href="https://github.com/ryuneng">유리빛나</a>           |
 |:---------------------------------------------------------------------:|:---------------------------------------------------------------------:|:---------------------------------------------------------------------:|:---------------------------------------------------------------------:|
 |<img src="https://avatars.githubusercontent.com/fkznsha23" width="150px">|<img src="https://avatars.githubusercontent.com/bsjin1122" width="150px">|<img src="https://avatars.githubusercontent.com/ohyeryung" width="150px">|<img src="https://avatars.githubusercontent.com/ryuneng" width="150px">|
 
