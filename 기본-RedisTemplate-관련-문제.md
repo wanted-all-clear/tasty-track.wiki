@@ -15,6 +15,8 @@
 
 <br>
 
+<br>
+
 ## 🧯 해결 방법
 
 `RedisConfig`를 생성해서 `RedisTemplate<String, Object>`를 직접 생성해주었습니다.
